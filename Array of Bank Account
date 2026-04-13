@@ -1,0 +1,39 @@
+import java.util.Scanner;
+
+     class BankAccount
+     {
+        long accountNumber;
+        String IFSCCode;
+        String balance;
+        int pin;
+     }
+
+     public class Day2{
+        public static void main(String[] args){
+            Scanner scan=new Scanner(System.in);
+            System.out.println("Enter the number of accounts:");
+            int n=scan.nextInt();
+            BankAccount[] a=new BankAccount[n];
+             for(int i=0;i<n;i++){
+                a[i]=new BankAccount();
+                scan.nextLine();
+               
+                System.out.println("Enter the account number:");
+                a[i].accountNumber=scan.nextLong();
+                System.out.println("Enter the IFSC code:");
+                a[i].IFSCCode=scan.nextLine();
+                System.out.println("Enter the Balance:");
+                a[i].balance=scan.nextLine();
+                System.out.println("Enter the pin:");
+                a[i].pin=scan.nextInt();
+                scan.nextLine(); // Consume the newline character
+                }
+                System.out.println("Account details:");
+
+                for(int i=0;i<n;i++){
+                    System.out.println("Account number"+a[i].accountNumber +"IFSCcode"+a[i].IFSCCode+"Balance"+a[i].balance+"Pin"+a[i].pin);
+                }
+            }
+
+        }
+     
